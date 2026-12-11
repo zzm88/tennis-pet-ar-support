@@ -10,4 +10,4 @@
 
 需要帮助时，请[向开发者提交问题](https://github.com/zzm88/tennis-pet-ar-support/issues/new)，附上 iPhone 型号、iOS 版本和复现步骤。问题是公开的，请勿附上电话号码、邮箱、私密照片或其他个人信息。
 
-[隐私政策](privacy.html)
+[隐私政策](https://github.com/zzm88/tennis-pet-ar-support/blob/main/privacy.md)

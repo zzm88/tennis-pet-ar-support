@@ -10,4 +10,4 @@
 
 如有隐私问题，请通过 [GitHub 支持渠道](https://github.com/zzm88/tennis-pet-ar-support/issues/new)联系开发者 `zzm88`。GitHub 上提交的问题是公开的，请勿提交个人信息。GitHub 按照其[隐私声明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)处理其服务上的信息。
 
-[应用支持](./)
+[应用支持](https://github.com/zzm88/tennis-pet-ar-support/blob/main/index.md)
